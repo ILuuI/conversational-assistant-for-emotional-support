@@ -2,9 +2,10 @@
 
 # Virtual Conversational Assistant for Emotional Support Based on AI
 
+[![Language: Python 3.10+](https://img.shields.io/badge/Language-Python%203.10%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
+[![LLM: Gemma 4 E2B](https://img.shields.io/badge/LLM-Gemma%204%20E2B-7135A6?style=flat-square)](https://huggingface.co/blog/gemma4)
+
 [![Status](https://img.shields.io/badge/Status-Research%20in%20Progress-orange?style=flat-square)](#presentation-history--project-status)
-[![Python](https://img.shields.io/badge/Python-3.10%2B-blue?style=flat-square&logo=python)](https://www.python.org/)
-[![LLM](https://img.shields.io/badge/LLM-Gemma%204%20E2B-purple?style=flat-square)](https://huggingface.co/blog/gemma4)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat-square)](LICENSE)
 
 **Universidad de Sucre · Sincelejo-Sucre, Colombia**
